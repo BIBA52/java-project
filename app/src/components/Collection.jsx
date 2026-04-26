@@ -2,24 +2,24 @@ import "./Collection.css";
 import PixelCard from "./PixelCard";
 
 const photos = [
-  { src: "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=400&fit=crop", label: "Dystopia Hoodie" },
-  { src: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop", label: "Noir Oversized Tee" },
-  { src: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&h=400&fit=crop", label: "Phantom Cargo" },
-  { src: "https://images.unsplash.com/photo-1544441893-675973e31985?w=400&h=400&fit=crop", label: "Chaos Bomber" },
-  { src: "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=400&h=400&fit=crop", label: "Revolt Leather" },
-  { src: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=400&fit=crop", label: "Vandal Denim" },
-  { src: "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=400&h=400&fit=crop", label: "Ruins Knit" },
-  { src: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&h=400&fit=crop", label: "Static Layer" },
+  { src: "https://images.unsplash.com/photo-1556048219-bb6978360b84?auto=format&fit=crop&w=900&q=80", label: "Milano Classic" },
+  { src: "https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80", label: "Roma Loafer" },
+  { src: "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80", label: "Torino Suede" },
+  { src: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80", label: "Napoli Drive" },
+  { src: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=80", label: "Veneto Prime" },
+  { src: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=900&q=80", label: "Siena Urban" },
+  { src: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80", label: "Florence Sport" },
+  { src: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80", label: "Palermo Signature" },
 ];
 
 export default function Collection() {
   return (
     <section className="collection" id="collection">
       <div className="container">
-        <h2>Коллекция SS'26</h2>
+        <h2>Лукбук Primavera 2026</h2>
         <p>
-          Новая коллекция вдохновлена городской культурой и свободой самовыражения.
-          Каждая вещь создана для тех, кто живёт на своей волне.
+          Сбалансировали традиции итальянской школы обувного дела и актуальный городской стиль.
+          Каждая пара создается для уверенного шага в любом ритме дня.
         </p>
         <div className="collection__grid">
           {photos.map((item, i) => (

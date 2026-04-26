@@ -21,8 +21,8 @@ html {
 
 body {
   font-family: "Inter", sans-serif;
-  color: #121315;
-  background: #F9F9F9;
+  color: #1f1a17;
+  background: #f7f1eb;
   margin: 0;
   padding-top: 0;
 }
@@ -46,7 +46,7 @@ h1, h2, h3 {
   cursor: pointer;
   font-weight: 700;
   font-family: "Inter", sans-serif;
-  font-size: 16px;
+  font-size: 15px;
   border: none;
   text-decoration: none;
   display: inline-block;
@@ -59,8 +59,8 @@ h1, h2, h3 {
 }
 
 .btn-primary {
-  background: #0C75F7;
-  color: #fff;
+  background: #c29d74;
+  color: #201a17;
 }
 
 @media (max-width: 768px) {

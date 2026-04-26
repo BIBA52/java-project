@@ -3,14 +3,14 @@ import "./Hero.css";
 export default function Hero() {
   return (
     <section className="hero" id="top">
-      <video className="hero__video" autoPlay muted loop playsInline>
-        <source src="/video/fon.mp4" type="video/mp4" />
-      </video>
+      <div className="hero__image"></div>
       <div className="hero__content">
-        <h1>Design Gang</h1>
+        <p className="hero__badge">Italian Craft Since 1989</p>
+        <h1>Ital</h1>
         <p>
-          Одежда. Эстетика. Стиль.
+          Премиальная итальянская обувь: ручная отделка, натуральная кожа и точная посадка.
         </p>
+        <a href="#catalog" className="btn btn-primary">Смотреть коллекцию</a>
       </div>
     </section>
   );

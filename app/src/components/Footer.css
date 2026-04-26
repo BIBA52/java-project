@@ -1,5 +1,5 @@
 .footer {
-  background: #121315;
+  background: #1b1613;
   color: #fff;
   padding: 60px 0 0;
   overflow: hidden;
@@ -51,7 +51,7 @@
 
 .social:hover {
   transform: scale(1.1);
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(194, 157, 116, 0.35);
 }
 
 .social svg {

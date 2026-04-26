@@ -1,6 +1,6 @@
 .catalog {
   padding: 100px 0;
-  background: #F9F9F9;
+  background: #f7f1eb;
   text-align: center;
 }
 
@@ -11,7 +11,7 @@
   margin-bottom: 60px;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: #121315;
+  color: #2a221e;
 }
 
 .catalog__grid {

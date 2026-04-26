@@ -2,19 +2,19 @@ import "./Catalog.css";
 import PixelCard from "./PixelCard";
 
 const categories = [
-  { title: "Худи и свитшоты", img: "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=400&h=500&fit=crop" },
-  { title: "Футболки", img: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop" },
-  { title: "Брюки и джоггеры", img: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop" },
-  { title: "Куртки", img: "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=400&h=500&fit=crop" },
-  { title: "Аксессуары", img: "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=400&h=500&fit=crop" },
-  { title: "Новинки", img: "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&h=500&fit=crop" },
+  { title: "Классические оксфорды", img: "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=80" },
+  { title: "Лоферы ручной работы", img: "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=80" },
+  { title: "Замшевые дерби", img: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" },
+  { title: "Премиум кеды", img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80" },
+  { title: "Ботинки челси", img: "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?auto=format&fit=crop&w=900&q=80" },
+  { title: "Сезонные новинки", img: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=80" },
 ];
 
 export default function Catalog() {
   return (
     <section className="catalog" id="catalog">
       <div className="container">
-        <h2>Каталог</h2>
+        <h2>Коллекция Ital</h2>
         <div className="catalog__grid">
           {categories.map((item, i) => (
             <PixelCard key={i} label={item.title}>
